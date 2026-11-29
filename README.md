@@ -12,7 +12,7 @@ Live site: https://okankaya07.github.io/
 - Custom PNG/JPG/WebP backgrounds (up to 8 MB), saved locally in the visitor's browser. Images are never uploaded to a server.
 - No analytics, tracking scripts, external fonts, or build dependencies.
 
-[Visual Studio walkthrough](docs/visual-studio/README.md)
+[VS Code source view](docs/vscode/README.md) · [Analysis notebooks and charts](https://github.com/OkanKaya07/data-science-portfolio/blob/main/docs/vscode/README.md)
 
 ## Editing and preview
 
